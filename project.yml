@@ -1,0 +1,38 @@
+name: XPostManager
+options:
+  bundleIdPrefix: com.example
+  deploymentTarget:
+    iOS: "17.0"
+    macOS: "14.0"
+  createIntermediateGroups: true
+settings:
+  base:
+    SWIFT_VERSION: "5.9"
+    DEVELOPMENT_TEAM: ""
+    CODE_SIGN_STYLE: Automatic
+    ENABLE_USER_SCRIPT_SANDBOXING: YES
+    GENERATE_INFOPLIST_FILE: YES
+    CURRENT_PROJECT_VERSION: "1"
+    MARKETING_VERSION: "1.0"
+targets:
+  XPostManager:
+    type: application
+    supportedDestinations: [iOS, macOS]
+    sources:
+      - path: XPostManager
+    resources:
+      - path: XPostManager/Assets.xcassets
+    settings:
+      base:
+        PRODUCT_BUNDLE_IDENTIFIER: com.example.XPostManager
+        INFOPLIST_KEY_CFBundleDisplayName: "X投稿マネージャー"
+        INFOPLIST_KEY_LSApplicationCategoryType: "public.app-category.social-networking"
+        INFOPLIST_KEY_NSCameraUsageDescription: "投稿に画像を添付するため、カメラを使用します。"
+        INFOPLIST_KEY_NSPhotoLibraryUsageDescription: "投稿に画像を添付するため、写真ライブラリにアクセスします。"
+        INFOPLIST_KEY_NSPhotoLibraryAddUsageDescription: "生成した画像を保存するため、写真ライブラリにアクセスします。"
+        INFOPLIST_KEY_UILaunchScreen_Generation: YES
+        INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad: "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight UIInterfaceOrientationPortraitUpsideDown"
+        INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone: "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight"
+        CODE_SIGN_ENTITLEMENTS: XPostManager/XPostManager.entitlements
+        TARGETED_DEVICE_FAMILY: "1,2"
+        SUPPORTS_MACCATALYST: NO
